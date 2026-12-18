@@ -826,6 +826,9 @@ input[type='range'] {
 .paperAccess .forthcoming {
   color: #dfcac3;
 }
+.paperAccess > :last-child {
+  grid-column: 1 / -1;
+}
 .paperAccess button {
   justify-content: flex-start;
 }
@@ -2538,34 +2541,9 @@ main .sectionKicker {
 .firstAccess a {
   gap: 0.38em;
 }
-.firstAccess:has(a + a) {
-  display: grid;
-  gap: 0.28em;
-  line-height: 1.12;
-  font-size: 0.88em;
-}
-.firstAccess:has(a + a) a {
-  justify-content: space-between;
-}
-.firstAccess:has(a + a) i {
-  width: 0.9em;
-  height: 0.9em;
-}
 .firstAccess a:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-.firstAccess .pending {
-  font-size: 0.91em;
-  font-weight: 450;
-  color: #f0dad4;
-}
-.firstAccess small {
-  display: block;
-  margin-top: 0.31em;
-  font-weight: 400;
-  font-size: 0.86em;
-  opacity: 1;
 }
 .fold + .fold {
   border-top: 0;
@@ -2736,9 +2714,6 @@ main .sectionKicker {
     font-size: 13px;
     gap: 8px;
   }
-  .firstAccess .pending {
-    font-size: 0.94em;
-  }
   .front nav {
     gap: 4vw;
   }
@@ -2841,7 +2816,6 @@ main .sectionKicker {
   white-space: nowrap;
 }
 .toplinks button,
-.pending,
 .firstAccess a {
   white-space: nowrap;
 }
