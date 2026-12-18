@@ -1,0 +1,241 @@
+﻿pose_id,validation_piece,start_frame,condition_or_substitute_piece,score_frame,mean_tip_error_after_8_steps_mm
+0,"Mozart, Sonata K. 332, III",1,Original,1,20.082131028175354
+0,"Mozart, Sonata K. 332, III",1,Minuet in G major,113,17.535515129566193
+0,"Mozart, Sonata K. 332, III",1,Synthetic exercise,0,18.272245302796364
+1,"Mozart, Sonata K. 332, III",117,Original,117,13.83102871477604
+1,"Mozart, Sonata K. 332, III",117,Minuet in G major,518,19.137348979711533
+1,"Mozart, Sonata K. 332, III",117,Synthetic exercise,0,9.676341898739338
+2,"Mozart, Sonata K. 332, III",234,Original,234,21.161917597055435
+2,"Mozart, Sonata K. 332, III",234,Minuet in G major,540,12.630494311451912
+2,"Mozart, Sonata K. 332, III",234,Synthetic exercise,0,8.744512684643269
+3,"Mozart, Sonata K. 332, III",350,Original,350,26.78806707262993
+3,"Mozart, Sonata K. 332, III",350,Minuet in G major,190,27.960145846009254
+3,"Mozart, Sonata K. 332, III",350,Synthetic exercise,0,7.084215525537729
+4,"Mozart, Sonata K. 332, III",467,Original,467,13.323393650352955
+4,"Mozart, Sonata K. 332, III",467,Minuet in G major,158,8.29294417053461
+4,"Mozart, Sonata K. 332, III",467,Synthetic exercise,0,12.517554685473442
+5,"Mozart, Sonata K. 332, III",583,Original,583,8.496420457959175
+5,"Mozart, Sonata K. 332, III",583,Minuet in G major,132,25.19720233976841
+5,"Mozart, Sonata K. 332, III",583,Synthetic exercise,0,11.738285422325134
+6,"Mozart, Sonata K. 332, III",700,Original,700,9.226588532328606
+6,"Mozart, Sonata K. 332, III",700,Minuet in G major,189,20.012522116303444
+6,"Mozart, Sonata K. 332, III",700,Synthetic exercise,0,23.33247661590576
+7,"Mozart, Sonata K. 332, III",817,Original,817,10.642806068062782
+7,"Mozart, Sonata K. 332, III",817,Minuet in G major,164,14.760181307792664
+7,"Mozart, Sonata K. 332, III",817,Synthetic exercise,0,6.330939941108227
+8,"Schumann, The Happy Farmer",2,Original,2,7.43562076240778
+8,"Schumann, The Happy Farmer",2,Piano Sonata No. 5,202,38.237035274505615
+8,"Schumann, The Happy Farmer",2,Synthetic exercise,0,10.782836936414242
+9,"Schumann, The Happy Farmer",79,Original,79,8.231168612837791
+9,"Schumann, The Happy Farmer",79,Piano Sonata No. 5,243,25.478865951299667
+9,"Schumann, The Happy Farmer",79,Synthetic exercise,0,9.148454293608665
+10,"Schumann, The Happy Farmer",156,Original,156,22.48379774391651
+10,"Schumann, The Happy Farmer",156,Piano Sonata No. 5,571,11.902352795004845
+10,"Schumann, The Happy Farmer",156,Synthetic exercise,0,9.894290938973427
+11,"Schumann, The Happy Farmer",233,Original,233,10.066035203635693
+11,"Schumann, The Happy Farmer",233,Piano Sonata No. 5,302,15.98268374800682
+11,"Schumann, The Happy Farmer",233,Synthetic exercise,0,18.482433632016182
+12,"Schumann, The Happy Farmer",311,Original,311,7.841525599360466
+12,"Schumann, The Happy Farmer",311,Piano Sonata No. 5,25,12.408921495079994
+12,"Schumann, The Happy Farmer",311,Synthetic exercise,0,16.931304708123207
+13,"Schumann, The Happy Farmer",388,Original,388,13.79773486405611
+13,"Schumann, The Happy Farmer",388,Piano Sonata No. 5,43,40.651969611644745
+13,"Schumann, The Happy Farmer",388,Synthetic exercise,0,18.08532513678074
+14,"Schumann, The Happy Farmer",465,Original,465,12.7174137160182
+14,"Schumann, The Happy Farmer",465,Piano Sonata No. 5,500,12.642468325793743
+14,"Schumann, The Happy Farmer",465,Synthetic exercise,0,14.394737780094147
+15,"Schumann, The Happy Farmer",543,Original,543,16.191737726330757
+15,"Schumann, The Happy Farmer",543,Piano Sonata No. 5,142,19.208086654543877
+15,"Schumann, The Happy Farmer",543,Synthetic exercise,0,9.872994385659695
+16,"Chopin, Polonaise Op. 53",3,Original,3,18.743108958005905
+16,"Chopin, Polonaise Op. 53",3,Wanderer Fantasy,606,47.06709831953049
+16,"Chopin, Polonaise Op. 53",3,Synthetic exercise,0,3.866941435262561
+17,"Chopin, Polonaise Op. 53",93,Original,93,8.479620330035686
+17,"Chopin, Polonaise Op. 53",93,Wanderer Fantasy,616,12.72704266011715
+17,"Chopin, Polonaise Op. 53",93,Synthetic exercise,0,5.829880479723215
+18,"Chopin, Polonaise Op. 53",184,Original,184,15.67014679312706
+18,"Chopin, Polonaise Op. 53",184,Wanderer Fantasy,687,14.257465489208698
+18,"Chopin, Polonaise Op. 53",184,Synthetic exercise,0,4.667602479457855
+19,"Chopin, Polonaise Op. 53",275,Original,275,12.495437636971474
+19,"Chopin, Polonaise Op. 53",275,Wanderer Fantasy,1077,12.98795361071825
+19,"Chopin, Polonaise Op. 53",275,Synthetic exercise,0,13.154899701476097
+20,"Chopin, Polonaise Op. 53",365,Original,365,22.443195804953575
+20,"Chopin, Polonaise Op. 53",365,Wanderer Fantasy,753,15.747461467981339
+20,"Chopin, Polonaise Op. 53",365,Synthetic exercise,0,9.637032635509968
+21,"Chopin, Polonaise Op. 53",456,Original,456,7.460175547748804
+21,"Chopin, Polonaise Op. 53",456,Wanderer Fantasy,70,12.320246547460556
+21,"Chopin, Polonaise Op. 53",456,Synthetic exercise,0,12.923399917781353
+22,"Chopin, Polonaise Op. 53",547,Original,547,6.379065569490194
+22,"Chopin, Polonaise Op. 53",547,Wanderer Fantasy,109,36.583419889211655
+22,"Chopin, Polonaise Op. 53",547,Synthetic exercise,0,13.125482015311718
+23,"Chopin, Polonaise Op. 53",638,Original,638,23.782595992088318
+23,"Chopin, Polonaise Op. 53",638,Wanderer Fantasy,745,10.999171994626522
+23,"Chopin, Polonaise Op. 53",638,Synthetic exercise,0,7.959366776049137
+24,"Liszt, Liebestraum No. 3",3,Original,3,21.142451092600822
+24,"Liszt, Liebestraum No. 3",3,"Sonata K. 284, III",368,17.29562319815159
+24,"Liszt, Liebestraum No. 3",3,Synthetic exercise,0,6.4970022067427635
+25,"Liszt, Liebestraum No. 3",95,Original,95,14.575017616152763
+25,"Liszt, Liebestraum No. 3",95,"Sonata K. 284, III",280,13.145376928150654
+25,"Liszt, Liebestraum No. 3",95,Synthetic exercise,0,11.290688998997211
+26,"Liszt, Liebestraum No. 3",188,Original,188,32.057084143161774
+26,"Liszt, Liebestraum No. 3",188,"Sonata K. 284, III",274,21.78182080388069
+26,"Liszt, Liebestraum No. 3",188,Synthetic exercise,0,29.220080003142357
+27,"Liszt, Liebestraum No. 3",281,Original,281,21.192926913499832
+27,"Liszt, Liebestraum No. 3",281,"Sonata K. 284, III",530,7.808526512235403
+27,"Liszt, Liebestraum No. 3",281,Synthetic exercise,0,14.033096842467785
+28,"Liszt, Liebestraum No. 3",374,Original,374,11.970345862209797
+28,"Liszt, Liebestraum No. 3",374,"Sonata K. 284, III",302,6.424606777727604
+28,"Liszt, Liebestraum No. 3",374,Synthetic exercise,0,7.785524241626263
+29,"Liszt, Liebestraum No. 3",467,Original,467,28.89261581003666
+29,"Liszt, Liebestraum No. 3",467,"Sonata K. 284, III",576,45.900773257017136
+29,"Liszt, Liebestraum No. 3",467,Synthetic exercise,0,6.421822123229504
+30,"Liszt, Liebestraum No. 3",560,Original,560,16.42879843711853
+30,"Liszt, Liebestraum No. 3",560,"Sonata K. 284, III",616,27.53050997853279
+30,"Liszt, Liebestraum No. 3",560,Synthetic exercise,0,5.1889568567276
+31,"Liszt, Liebestraum No. 3",653,Original,653,12.894250452518463
+31,"Liszt, Liebestraum No. 3",653,"Sonata K. 284, III",38,24.452272802591324
+31,"Liszt, Liebestraum No. 3",653,Synthetic exercise,0,14.800052158534527
+32,"Mussorgsky, Bydło",1,Original,1,109.67928171157837
+32,"Mussorgsky, Bydło",1,"Sonata No. 8, II",724,19.45333555340767
+32,"Mussorgsky, Bydło",1,Synthetic exercise,0,9.769536554813385
+33,"Mussorgsky, Bydło",55,Original,55,20.13719268143177
+33,"Mussorgsky, Bydło",55,"Sonata No. 8, II",363,25.012612342834473
+33,"Mussorgsky, Bydło",55,Synthetic exercise,0,19.822096452116966
+34,"Mussorgsky, Bydło",110,Original,110,18.85954663157463
+34,"Mussorgsky, Bydło",110,"Sonata No. 8, II",860,28.82222831249237
+34,"Mussorgsky, Bydło",110,Synthetic exercise,0,11.913114227354527
+35,"Mussorgsky, Bydło",165,Original,165,12.700107879936695
+35,"Mussorgsky, Bydło",165,"Sonata No. 8, II",955,18.70417408645153
+35,"Mussorgsky, Bydło",165,Synthetic exercise,0,7.735021412372589
+36,"Mussorgsky, Bydło",219,Original,219,19.118215888738632
+36,"Mussorgsky, Bydło",219,"Sonata No. 8, II",705,13.11597228050232
+36,"Mussorgsky, Bydło",219,Synthetic exercise,0,19.486797973513603
+37,"Mussorgsky, Bydło",274,Original,274,41.382674127817154
+37,"Mussorgsky, Bydło",274,"Sonata No. 8, II",672,35.30922532081604
+37,"Mussorgsky, Bydło",274,Synthetic exercise,0,24.262093007564545
+38,"Mussorgsky, Bydło",329,Original,329,11.392641812562943
+38,"Mussorgsky, Bydło",329,"Sonata No. 8, II",269,14.692331664264202
+38,"Mussorgsky, Bydło",329,Synthetic exercise,0,6.947548594325781
+39,"Mussorgsky, Bydło",384,Original,384,22.56527915596962
+39,"Mussorgsky, Bydło",384,"Sonata No. 8, II",130,16.451183706521988
+39,"Mussorgsky, Bydło",384,Synthetic exercise,0,12.907464988529682
+40,"Piano Sonata, I",5,Original,5,12.32809666544199
+40,"Piano Sonata, I",5,"Nocturne, Op. 9 No. 2",225,16.525542363524437
+40,"Piano Sonata, I",5,Synthetic exercise,0,6.2278443947434425
+41,"Piano Sonata, I",104,Original,104,6.804834119975567
+41,"Piano Sonata, I",104,"Nocturne, Op. 9 No. 2",525,17.83398911356926
+41,"Piano Sonata, I",104,Synthetic exercise,0,14.41845577210188
+42,"Piano Sonata, I",203,Original,203,12.591672129929066
+42,"Piano Sonata, I",203,"Nocturne, Op. 9 No. 2",682,9.305760264396667
+42,"Piano Sonata, I",203,Synthetic exercise,0,4.301134962588549
+43,"Piano Sonata, I",303,Original,303,9.950919076800346
+43,"Piano Sonata, I",303,"Nocturne, Op. 9 No. 2",219,15.465940348803997
+43,"Piano Sonata, I",303,Synthetic exercise,0,5.462416913360357
+44,"Piano Sonata, I",402,Original,402,17.118509858846664
+44,"Piano Sonata, I",402,"Nocturne, Op. 9 No. 2",536,19.77413520216942
+44,"Piano Sonata, I",402,Synthetic exercise,0,20.617490634322166
+45,"Piano Sonata, I",502,Original,502,12.80087698251009
+45,"Piano Sonata, I",502,"Nocturne, Op. 9 No. 2",529,28.63413095474243
+45,"Piano Sonata, I",502,Synthetic exercise,0,16.034910455346107
+46,"Piano Sonata, I",601,Original,601,25.24052932858467
+46,"Piano Sonata, I",601,"Nocturne, Op. 9 No. 2",122,15.670869499444962
+46,"Piano Sonata, I",601,Synthetic exercise,0,7.971678860485554
+47,"Piano Sonata, I",701,Original,701,6.1122216284275055
+47,"Piano Sonata, I",701,"Nocturne, Op. 9 No. 2",667,10.944545269012451
+47,"Piano Sonata, I",701,Synthetic exercise,0,18.555473536252975
+48,"Debussy, Rêverie",1,Original,1,13.315379619598389
+48,"Debussy, Rêverie",1,"Norwegian Dance, Op. 35 No. 3",562,15.352241694927216
+48,"Debussy, Rêverie",1,Synthetic exercise,0,7.637848611921072
+49,"Debussy, Rêverie",112,Original,112,18.28891783952713
+49,"Debussy, Rêverie",112,"Norwegian Dance, Op. 35 No. 3",99,14.361552894115448
+49,"Debussy, Rêverie",112,Synthetic exercise,0,23.686710745096207
+50,"Debussy, Rêverie",224,Original,224,10.75809821486473
+50,"Debussy, Rêverie",224,"Norwegian Dance, Op. 35 No. 3",175,11.168085038661957
+50,"Debussy, Rêverie",224,Synthetic exercise,0,3.801576793193817
+51,"Debussy, Rêverie",336,Original,336,11.85799203813076
+51,"Debussy, Rêverie",336,"Norwegian Dance, Op. 35 No. 3",317,51.04696750640869
+51,"Debussy, Rêverie",336,Synthetic exercise,0,7.699312176555395
+52,"Debussy, Rêverie",448,Original,448,13.263808563351631
+52,"Debussy, Rêverie",448,"Norwegian Dance, Op. 35 No. 3",143,17.093924805521965
+52,"Debussy, Rêverie",448,Synthetic exercise,0,6.1242347583174706
+53,"Debussy, Rêverie",560,Original,560,8.61464999616146
+53,"Debussy, Rêverie",560,"Norwegian Dance, Op. 35 No. 3",329,12.92707771062851
+53,"Debussy, Rêverie",560,Synthetic exercise,0,4.478312097489834
+54,"Debussy, Rêverie",672,Original,672,17.32957921922207
+54,"Debussy, Rêverie",672,"Norwegian Dance, Op. 35 No. 3",485,15.759039670228958
+54,"Debussy, Rêverie",672,Synthetic exercise,0,17.148908227682114
+55,"Debussy, Rêverie",784,Original,784,23.557119071483612
+55,"Debussy, Rêverie",784,"Norwegian Dance, Op. 35 No. 3",418,11.555825360119343
+55,"Debussy, Rêverie",784,Synthetic exercise,0,12.210311368107796
+56,"Bach, English Suite No. 2, Prelude",1,Original,1,7.0799486711621284
+56,"Bach, English Suite No. 2, Prelude",1,"Holberg Suite, Op. 40, V",799,18.91060173511505
+56,"Bach, English Suite No. 2, Prelude",1,Synthetic exercise,0,5.9647997841238976
+57,"Bach, English Suite No. 2, Prelude",75,Original,75,38.6643186211586
+57,"Bach, English Suite No. 2, Prelude",75,"Holberg Suite, Op. 40, V",705,11.103753931820393
+57,"Bach, English Suite No. 2, Prelude",75,Synthetic exercise,0,16.909508034586906
+58,"Bach, English Suite No. 2, Prelude",150,Original,150,12.610320933163166
+58,"Bach, English Suite No. 2, Prelude",150,"Holberg Suite, Op. 40, V",686,24.361908435821533
+58,"Bach, English Suite No. 2, Prelude",150,Synthetic exercise,0,23.59527163207531
+59,"Bach, English Suite No. 2, Prelude",225,Original,225,8.472766727209091
+59,"Bach, English Suite No. 2, Prelude",225,"Holberg Suite, Op. 40, V",291,10.0926011800766
+59,"Bach, English Suite No. 2, Prelude",225,Synthetic exercise,0,8.656501770019531
+60,"Bach, English Suite No. 2, Prelude",299,Original,299,33.31856429576874
+60,"Bach, English Suite No. 2, Prelude",299,"Holberg Suite, Op. 40, V",1031,18.613724038004875
+60,"Bach, English Suite No. 2, Prelude",299,Synthetic exercise,0,12.141251936554909
+61,"Bach, English Suite No. 2, Prelude",374,Original,374,7.356771267950535
+61,"Bach, English Suite No. 2, Prelude",374,"Holberg Suite, Op. 40, V",874,17.313161864876747
+61,"Bach, English Suite No. 2, Prelude",374,Synthetic exercise,0,10.24830061942339
+62,"Bach, English Suite No. 2, Prelude",449,Original,449,22.56934344768524
+62,"Bach, English Suite No. 2, Prelude",449,"Holberg Suite, Op. 40, V",409,13.663941994309425
+62,"Bach, English Suite No. 2, Prelude",449,Synthetic exercise,0,18.855448812246323
+63,"Bach, English Suite No. 2, Prelude",524,Original,524,22.345634177327156
+63,"Bach, English Suite No. 2, Prelude",524,"Holberg Suite, Op. 40, V",938,17.47077889740467
+63,"Bach, English Suite No. 2, Prelude",524,Synthetic exercise,0,7.626060396432877
+64,"Rachmaninoff, Prelude Op. 23 No. 9",3,Original,3,17.87012629210949
+64,"Rachmaninoff, Prelude Op. 23 No. 9",3,The Entertainer,257,8.392637595534325
+64,"Rachmaninoff, Prelude Op. 23 No. 9",3,Synthetic exercise,0,17.13475212454796
+65,"Rachmaninoff, Prelude Op. 23 No. 9",63,Original,63,10.595031082630157
+65,"Rachmaninoff, Prelude Op. 23 No. 9",63,The Entertainer,255,10.208448395133018
+65,"Rachmaninoff, Prelude Op. 23 No. 9",63,Synthetic exercise,0,8.322866633534431
+66,"Rachmaninoff, Prelude Op. 23 No. 9",123,Original,123,15.87662659585476
+66,"Rachmaninoff, Prelude Op. 23 No. 9",123,The Entertainer,255,22.789834067225456
+66,"Rachmaninoff, Prelude Op. 23 No. 9",123,Synthetic exercise,0,6.387273781001568
+67,"Rachmaninoff, Prelude Op. 23 No. 9",183,Original,183,74.07979667186737
+67,"Rachmaninoff, Prelude Op. 23 No. 9",183,The Entertainer,336,11.43130473792553
+67,"Rachmaninoff, Prelude Op. 23 No. 9",183,Synthetic exercise,0,8.329315111041069
+68,"Rachmaninoff, Prelude Op. 23 No. 9",243,Original,243,13.011549599468708
+68,"Rachmaninoff, Prelude Op. 23 No. 9",243,The Entertainer,311,21.997369825839996
+68,"Rachmaninoff, Prelude Op. 23 No. 9",243,Synthetic exercise,0,15.764784067869186
+69,"Rachmaninoff, Prelude Op. 23 No. 9",303,Original,303,18.115784972906113
+69,"Rachmaninoff, Prelude Op. 23 No. 9",303,The Entertainer,363,19.325971603393555
+69,"Rachmaninoff, Prelude Op. 23 No. 9",303,Synthetic exercise,0,17.615556716918945
+70,"Rachmaninoff, Prelude Op. 23 No. 9",363,Original,363,12.270499020814896
+70,"Rachmaninoff, Prelude Op. 23 No. 9",363,The Entertainer,428,12.916723266243935
+70,"Rachmaninoff, Prelude Op. 23 No. 9",363,Synthetic exercise,0,8.650170639157295
+71,"Rachmaninoff, Prelude Op. 23 No. 9",424,Original,424,45.522015541791916
+71,"Rachmaninoff, Prelude Op. 23 No. 9",424,The Entertainer,100,19.400399178266525
+71,"Rachmaninoff, Prelude Op. 23 No. 9",424,Synthetic exercise,0,17.922688275575638
+72,"Grieg, Lyric Pieces Op. 38 No. 1",1,Original,1,19.579071551561356
+72,"Grieg, Lyric Pieces Op. 38 No. 1",1,"Prelude, Book I No. 2",232,13.238856568932533
+72,"Grieg, Lyric Pieces Op. 38 No. 1",1,Synthetic exercise,0,12.992520816624165
+73,"Grieg, Lyric Pieces Op. 38 No. 1",44,Original,44,12.466040439903736
+73,"Grieg, Lyric Pieces Op. 38 No. 1",44,"Prelude, Book I No. 2",132,14.863759279251099
+73,"Grieg, Lyric Pieces Op. 38 No. 1",44,Synthetic exercise,0,7.931273430585861
+74,"Grieg, Lyric Pieces Op. 38 No. 1",87,Original,87,13.371792621910572
+74,"Grieg, Lyric Pieces Op. 38 No. 1",87,"Prelude, Book I No. 2",265,78.59914004802704
+74,"Grieg, Lyric Pieces Op. 38 No. 1",87,Synthetic exercise,0,14.038005843758583
+75,"Grieg, Lyric Pieces Op. 38 No. 1",130,Original,130,14.159495010972023
+75,"Grieg, Lyric Pieces Op. 38 No. 1",130,"Prelude, Book I No. 2",102,14.658888801932335
+75,"Grieg, Lyric Pieces Op. 38 No. 1",130,Synthetic exercise,0,8.232866413891315
+76,"Grieg, Lyric Pieces Op. 38 No. 1",174,Original,174,22.132856771349907
+76,"Grieg, Lyric Pieces Op. 38 No. 1",174,"Prelude, Book I No. 2",306,31.42324835062027
+76,"Grieg, Lyric Pieces Op. 38 No. 1",174,Synthetic exercise,0,18.267130479216576
+77,"Grieg, Lyric Pieces Op. 38 No. 1",217,Original,217,11.20873261243105
+77,"Grieg, Lyric Pieces Op. 38 No. 1",217,"Prelude, Book I No. 2",284,64.28620219230652
+77,"Grieg, Lyric Pieces Op. 38 No. 1",217,Synthetic exercise,0,9.029628708958626
+78,"Grieg, Lyric Pieces Op. 38 No. 1",260,Original,260,29.360581189393997
+78,"Grieg, Lyric Pieces Op. 38 No. 1",260,"Prelude, Book I No. 2",73,16.89758524298668
+78,"Grieg, Lyric Pieces Op. 38 No. 1",260,Synthetic exercise,0,18.422672525048256
+79,"Grieg, Lyric Pieces Op. 38 No. 1",304,Original,304,9.952428750693798
+79,"Grieg, Lyric Pieces Op. 38 No. 1",304,"Prelude, Book I No. 2",76,13.662794604897499
+79,"Grieg, Lyric Pieces Op. 38 No. 1",304,Synthetic exercise,0,8.980127051472664
