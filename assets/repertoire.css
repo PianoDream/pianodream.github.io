@@ -278,14 +278,17 @@ select option {
     --wall: radial-gradient(78% 89% at 43% 34%, #901b26, #891923 52%, #74121b);
   }
 }
-#cover > .viewMode[aria-busy='true'] { cursor: progress; }
+#viewMode[aria-busy='true'] { cursor: progress; }
+#cover > .heroFilm small { font-weight: 400; opacity: .86; }
+#cover > .heroFilm i { width: .9em; height: .9em; }
+.toplinks #viewMode i { width: 1.3em; height: 1.3em; }
 #cover.cameraMoving .titleblock {
   will-change: opacity, transform;
 }
 #cover.stageActive #stage3d {
   opacity: var(--scene, 1);
 }
-#cover > .viewMode {
+#cover > .cornerAction {
   position: absolute;
   top: 2.15vw;
   right: var(--left);
@@ -302,29 +305,28 @@ select option {
   border: 1px solid #fff4de5c;
   border-radius: 999px;
   box-shadow: 0 6px 20px #1e02073d;
-  /* The two faces use opposite polarities. Cross-fading ink and paper
-     would make the label disappear halfway through the switch. */
+  /* Keep both button labels legible during a camera move. */
   transition: border-color 0.18s ease;
 }
-#cover > .viewMode:hover {
+#cover > .cornerAction:hover {
   background: #5f0d1b;
   border-color: #fff4deb8;
   text-decoration: none;
 }
-#cover > .viewMode i {
+#cover > .cornerAction i {
   width: 1.08em;
   height: 1.08em;
   transition: transform 0.36s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
-#cover.overheadMode > .viewMode {
+#cover.overheadMode > .cornerAction {
   color: #540d18;
   background: var(--ivory);
   border-color: var(--ivory);
 }
-#cover.overheadMode > .viewMode:hover {
+#cover.overheadMode > .cornerAction:hover {
   background: #f2decb;
 }
-#cover.overheadMode > .viewMode i {
+#cover.overheadMode > .cornerAction i {
   transform: rotate(180deg);
 }
 .front,
@@ -996,7 +998,7 @@ dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   #cover #stage3d,
   #cover .titleblock,
-  #cover > .viewMode i {
+  #cover > .cornerAction i {
     transition: none;
   }
 }
@@ -1046,7 +1048,7 @@ dialog::backdrop {
     height: 23%;
     background: linear-gradient(#741321 0%, #741321f7 34%, transparent);
   }
-  #cover > .viewMode {
+  #cover > .cornerAction {
     top: auto;
     bottom: 14px;
     right: var(--left);
@@ -2704,7 +2706,7 @@ main .sectionKicker {
   .front {
     top: 1.68vw;
   }
-  #cover > .viewMode {
+  #cover > .cornerAction {
     top: 1.64vw;
   }
   .titleblock {
